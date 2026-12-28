@@ -1,5 +1,5 @@
 {% set name = "sdv" %}
-{% set version = "2.2.0" %}
+{% set version = "2.2.1" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/sdv-{{ version }}.tar.gz
-  sha256: c41083ae198ffc686e68f23b7546015487748e76d0e14d63f26b63321ee8ce96
+  sha256: d5b781f350da1dbf5673012dc0ab6dc87ecb77ecd9a0849732749b96c80178a4
 
 build:
   number: 0
